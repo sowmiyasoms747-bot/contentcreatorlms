@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ALS logo (placeholder)">
+  <rect width="64" height="64" rx="14" fill="#fff"/>
+  <path d="M14 18 L32 11 L50 18 L32 25 Z" fill="#103B73"/>
+  <path d="M44 20 v8" stroke="#103B73" stroke-width="2"/>
+  <circle cx="44" cy="29" r="2" fill="#F39C12"/>
+  <text x="32" y="50" text-anchor="middle" font-family="Lexend, Inter, sans-serif" font-weight="700" font-size="22" fill="#1650D8">AL<tspan fill="#F39C12">S</tspan></text>
+</svg>
